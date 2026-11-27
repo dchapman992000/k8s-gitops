@@ -15,3 +15,8 @@ variable "sops_age_key_path" {
   type        = string
   default     = ""
 }
+variable "kind_podman_machine" {
+  description = "Podman VM receiving the audit policy. Set to null when the runtime can bind-mount files directly from the Terraform host."
+  type        = string
+  default     = "podman-machine-default"
+}
