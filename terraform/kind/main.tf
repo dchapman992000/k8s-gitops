@@ -4,7 +4,7 @@ terraform {
   required_providers {
     kind = {
       source  = "tehcyx/kind"
-      version = ">= 0.4"
+      version = ">= 0.13.0"
     }
     null = {
       source  = "hashicorp/null"
