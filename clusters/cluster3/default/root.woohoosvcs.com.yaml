@@ -24,7 +24,7 @@ spec:
       containers:
         - name: root
           image: localhost/root
-          imagePullPolicy: "Always"
+          imagePullPolicy: "IfNotPresent"
           resources:
             requests:
               cpu: "25m"
